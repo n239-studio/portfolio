@@ -265,7 +265,8 @@
 
   /* WORK — editorial grid, no boxes/cards, rule-separated */
   .work-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px 48px;}
-  @media(max-width:760px){.work-grid{grid-template-columns:1fr; gap:32px;}}
+  .flagship-grid + .work-grid{margin-top:48px;}
+  @media(max-width:760px){.work-grid{grid-template-columns:1fr; gap:32px;} .flagship-grid + .work-grid{margin-top:32px;}}
   .work-item{border-top:1px solid var(--line); padding-top:22px;}
   .work-grid .tag-row{min-height:64px; align-content:flex-start;}
   @media(max-width:760px){.work-grid .tag-row{min-height:0;}}
@@ -658,6 +659,35 @@
         </div>
       </div>
     </div>
+
+    <div class="work-grid">
+      <div class="work-item">
+        <div class="thumb thumb-carousel">
+          <img src="thumb-apex-design.webp" alt="APEX IPC 2026 展位背板設計輸出" class="active" style="object-position:center 70%" loading="lazy" decoding="async">
+          <img src="thumb-apex-2.webp" alt="APEX IPC 2026 展位現場照片" style="object-position:center 15%" loading="lazy" decoding="async">
+          <button type="button" class="thumb-arrow prev" aria-label="上一張">&#8249;</button>
+          <button type="button" class="thumb-arrow next" aria-label="下一張">&#8250;</button>
+        </div>
+        <div class="tag-row"><span class="tag">Exhibition Design</span><span class="tag">Affinity</span><span class="tag">Backdrop Design</span><span class="tag">Brand System</span></div>
+        <h3>展會視覺與現場設計 — APEX IPC 2026</h3>
+        <div class="story">
+          <p>主導 DaoAI 在 APEX IPC 2026（美國安納罕）的展位視覺概念與大型背板完稿排版送印；並統籌 InnoVEX 與 Computex 現場展示影片及全套展會文宣素材。</p>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <div class="thumb">
+          <video controls preload="metadata" poster="thumb-ai-programming-cn-v2.webp" playsinline style="object-position:center 40%">
+            <source src="daoai-ai-programming-cn-v2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="tag-row"><span class="tag">Video</span><span class="tag">CapCut</span><span class="tag">AI生成畫面混剪</span></div>
+        <h3>產品與品牌行銷影片</h3>
+        <div class="story">
+          <p>包辦腳本、拍攝、剪輯，並利用AI工具生成的畫面混合實拍素材，親自完成多支產品發布與短影音內容。</p>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- CATEGORY 2: 技術轉譯與產品 -->
@@ -743,33 +773,6 @@
       <div class="work-category-sub">視覺設計與動態內容 · Multimedia &amp; Creative Production</div>
     </div>
     <div class="work-grid">
-
-      <div class="work-item">
-        <div class="thumb thumb-carousel">
-          <img src="thumb-apex-design.webp" alt="APEX IPC 2026 展位背板設計輸出" class="active" style="object-position:center 70%" loading="lazy" decoding="async">
-          <img src="thumb-apex-2.webp" alt="APEX IPC 2026 展位現場照片" style="object-position:center 15%" loading="lazy" decoding="async">
-          <button type="button" class="thumb-arrow prev" aria-label="上一張">&#8249;</button>
-          <button type="button" class="thumb-arrow next" aria-label="下一張">&#8250;</button>
-        </div>
-        <div class="tag-row"><span class="tag">Exhibition Design</span><span class="tag">Affinity</span><span class="tag">Backdrop Design</span><span class="tag">Brand System</span></div>
-        <h3>展會視覺與現場設計 — APEX IPC 2026</h3>
-        <div class="story">
-          <p>主導 DaoAI 在 APEX IPC 2026（美國安納罕）的展位視覺概念與大型背板完稿排版送印；並統籌 InnoVEX 與 Computex 現場展示影片及全套展會文宣素材。</p>
-        </div>
-      </div>
-
-      <div class="work-item">
-        <div class="thumb">
-          <video controls preload="metadata" poster="thumb-ai-programming-cn-v2.webp" playsinline style="object-position:center 40%">
-            <source src="daoai-ai-programming-cn-v2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="tag-row"><span class="tag">Video</span><span class="tag">CapCut</span><span class="tag">AI生成畫面混剪</span></div>
-        <h3>產品與品牌行銷影片</h3>
-        <div class="story">
-          <p>包辦腳本、拍攝、剪輯，並利用AI工具生成的畫面混合實拍素材，親自完成多支產品發布與短影音內容。</p>
-        </div>
-      </div>
 
       <div class="work-item">
         <div class="thumb thumb-carousel">
@@ -1025,7 +1028,7 @@
             '針對旗艦機 HTC U12+ 親自排版設計一頁式產品特點手冊與競品比較，整合品牌調性、技術規格與第一線銷售話術，支援全台電信與門市通路。',
             '主導向香港數碼港（Cyberport）夥伴與電信高層進行的 XR／元宇宙商業提案簡報；並在 HTC 期間負責 U12+ 發表會簡報、新聞稿、官方產品頁審查與 300+ 人第一線支援。'
           ],
-          '#work .tag': ['0→1 Marketing Stack', 'Internal CRM', 'AI Agent &amp; Workflow', 'SEO/GEO Inbound', 'Tech Translation', 'Use Case Design', 'Website', 'Exhibition', 'Brand Storytelling', 'Information Architecture', 'OMO &amp; Conversion Funnel', 'Interactive UX', '星盤與八字命盤', '對話抽偉特塔羅', '情緒與決策追蹤', '地端加密與隱私', '外食拍照辨識', '餐後昏沉預測', '平手補償建議', '身體感受趨勢', 'Exhibition Design', 'Affinity', 'Backdrop Design', 'Brand System', 'Video', 'CapCut', 'AI生成畫面混剪', 'Print &amp; Layout', 'Canva', 'Illustrator', 'Keynote', 'Presentation Design', 'XR / Metaverse'],
+          '#work .tag': ['0→1 Marketing Stack', 'Internal CRM', 'AI Agent &amp; Workflow', 'SEO/GEO Inbound', 'Exhibition Design', 'Affinity', 'Backdrop Design', 'Brand System', 'Video', 'CapCut', 'AI生成畫面混剪', 'Tech Translation', 'Use Case Design', 'Website', 'Exhibition', 'Brand Storytelling', 'Information Architecture', 'OMO &amp; Conversion Funnel', 'Interactive UX', '星盤與八字命盤', '對話抽偉特塔羅', '情緒與決策追蹤', '地端加密與隱私', '外食拍照辨識', '餐後昏沉預測', '平手補償建議', '身體感受趨勢', 'Print &amp; Layout', 'Canva', 'Illustrator', 'Keynote', 'Presentation Design', 'XR / Metaverse'],
           '.app-download-btn': ['前往 App 下載頁 ↗', '前往 App Store 下載 ↗'],
           '.current-badge': ['現職'],
           '.titem .period': ['2025.01 – 2026.07', '2023.05 – 2024.06', '2022.03 – 2023.04', '2020.06 – 2022.03', '2013.11 – 2019.09'],
@@ -1145,7 +1148,7 @@
             'Designed and laid out the one-page product feature sheet and competitive comparison for the flagship HTC U12+, aligning brand tone, technical specs, and frontline sales messaging across Taiwan telecom and retail channels.',
             'Led XR and metaverse commercial pitch decks for HK Cyberport partners and telecom executives; also owned HTC U12+ launch keynote slides, press releases, official product page QA, and frontline support for 300+ retail staff.'
           ],
-          '#work .tag': ['0→1 Marketing Stack', 'Internal CRM', 'AI Agent &amp; Workflow', 'SEO/GEO Inbound', 'Tech Translation', 'Use Case Design', 'Website', 'Exhibition', 'Brand Storytelling', 'Information Architecture', 'OMO &amp; Conversion Funnel', 'Interactive UX', 'Astrology &amp; BaZi', 'In-Chat Tarot', 'Mood &amp; Decision Tracker', 'Local-First Privacy', 'Photo Food Logging', 'Fatigue &amp; GI Prediction', 'Meal Balancing Advice', 'Body State Trends', 'Exhibition Design', 'Affinity', 'Backdrop Design', 'Brand System', 'Video', 'CapCut', 'AI-Generated Mixed Footage', 'Print &amp; Layout', 'Canva', 'Illustrator', 'Keynote', 'Presentation Design', 'XR / Metaverse'],
+          '#work .tag': ['0→1 Marketing Stack', 'Internal CRM', 'AI Agent &amp; Workflow', 'SEO/GEO Inbound', 'Exhibition Design', 'Affinity', 'Backdrop Design', 'Brand System', 'Video', 'CapCut', 'AI-Generated Mixed Footage', 'Tech Translation', 'Use Case Design', 'Website', 'Exhibition', 'Brand Storytelling', 'Information Architecture', 'OMO &amp; Conversion Funnel', 'Interactive UX', 'Astrology &amp; BaZi', 'In-Chat Tarot', 'Mood &amp; Decision Tracker', 'Local-First Privacy', 'Photo Food Logging', 'Fatigue &amp; GI Prediction', 'Meal Balancing Advice', 'Body State Trends', 'Print &amp; Layout', 'Canva', 'Illustrator', 'Keynote', 'Presentation Design', 'XR / Metaverse'],
           '.app-download-btn': ['Get the App ↗', 'Download on App Store ↗'],
           '.current-badge': ['Current'],
           '.titem .period': ['Jan 2025 – Jul 2026', 'May 2023 – Jun 2024', 'Mar 2022 – Apr 2023', 'Jun 2020 – Mar 2022', 'Nov 2013 – Sep 2019'],
