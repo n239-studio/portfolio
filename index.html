@@ -341,10 +341,10 @@
     align-items:stretch; margin-top:28px; padding-top:24px; border-top:1px solid var(--line);
   }
   .performance-shot{
-    margin:0; aspect-ratio:1283/852; border:1px solid var(--line); border-radius:8px;
-    overflow:hidden; background:#eef3fa; cursor:zoom-in;
+    margin:0; aspect-ratio:1956/1428; border:1px solid var(--line); border-radius:8px;
+    overflow:hidden; background:#fff;
   }
-  .performance-shot img{width:100%; height:100%; object-fit:cover; display:block;}
+  .performance-shot img, .performance-shot video{width:100%; height:100%; object-fit:contain; display:block;}
   .performance-summary{display:flex; flex-direction:column; justify-content:space-between; min-width:0;}
   .performance-kicker{font-size:10px; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; color:var(--ink);}
   .performance-context{margin-top:5px; color:var(--muted); font-size:12px; line-height:1.5;}
@@ -641,18 +641,18 @@
           </ul>
           <div class="performance-proof">
             <figure class="performance-shot">
-              <img src="seo-performance-gsc.webp" alt="DaoAI Google Search Console 近三個月台灣搜尋成效" loading="lazy" decoding="async">
+              <video controls autoplay muted loop playsinline webkit-playsinline preload="metadata" aria-label="Google 搜尋 AI AOI 實測第 2 名與 AI 收錄影片">
+                <source src="seo-ai-aoi.mp4" type="video/mp4">
+              </video>
             </figure>
             <div class="performance-summary">
               <div>
-                <div class="performance-kicker">SEO Performance</div>
-                <div class="performance-context">Google Search Console · 近三個月 · 台灣</div>
+                <div class="performance-kicker">SEO / GEO Ranking Proof</div>
+                <div class="performance-context">Google 台灣自然搜尋 · 截至 2026 年 10 月</div>
               </div>
               <div class="performance-metrics">
-                <div class="performance-metric"><span class="performance-value">203</span><span class="performance-label">自然搜尋點擊</span></div>
-                <div class="performance-metric"><span class="performance-value">3.22K</span><span class="performance-label">搜尋曝光</span></div>
-                <div class="performance-metric"><span class="performance-value">6.3%</span><span class="performance-label">平均點閱率</span></div>
-                <div class="performance-metric"><span class="performance-value">7.3</span><span class="performance-label">平均排名</span></div>
+                <div class="performance-metric"><span class="performance-value">#2</span><span class="performance-label">「AI AOI」自然排名</span></div>
+                <div class="performance-metric"><span class="performance-value">10+ / mo</span><span class="performance-label">企業主動洽詢</span></div>
               </div>
             </div>
           </div>
@@ -1019,8 +1019,8 @@
             '以 <strong>SEO/GEO、自建 CRM 與 AI 工作流</strong> 建立 Inbound 獲客與線索管理機制，每月帶來 10+ 筆企業主動洽詢。',
             '網站與 CRM 系統承接 <strong>美國富士康、中國 Dell、Inventec、NXP、Honeywell Aerospace、Advantech</strong> 等製造與科技大廠的主動洽詢。'
           ],
-          '.performance-context': ['Google Search Console · 近三個月 · 台灣'],
-          '.performance-label': ['自然搜尋點擊', '搜尋曝光', '平均點閱率', '平均排名'],
+          '.performance-context': ['Google 台灣自然搜尋 · 截至 2026 年 10 月'],
+          '.performance-label': ['「AI AOI」自然排名', '企業主動洽詢'],
           '.work-item h3': ['展會視覺與現場設計 — APEX IPC 2026', '產品與品牌行銷影片', 'HTC U12+ 產品行銷手冊與通路賦能', 'HTC：跨國發表簡報、商業提案與亞太在地化'],
           '.work-item .story p': [
             '主導 DaoAI 在 APEX IPC 2026（美國安納罕）的展位視覺概念與大型背板完稿排版送印；並統籌 InnoVEX 與 Computex 現場展示影片及全套展會文宣素材。',
@@ -1139,8 +1139,8 @@
             'Built an inbound pipeline and lead management system via <strong>SEO/GEO, custom CRM, and AI workflows</strong>, generating 10+ enterprise inquiries per month.',
             'Captured inbound inquiries from manufacturers and technology companies including <strong>Foxconn US, Dell China, Inventec, NXP, Honeywell Aerospace, and Advantech</strong>.'
           ],
-          '.performance-context': ['Google Search Console · Last 3 months · Taiwan'],
-          '.performance-label': ['Organic Clicks', 'Search Impressions', 'Average CTR', 'Average Position'],
+          '.performance-context': ['Google Taiwan Organic Search · As of Oct 2026'],
+          '.performance-label': ['"AI AOI" Organic Rank', 'Monthly Inquiries'],
           '.work-item h3': ['Trade Show Visual Design &amp; Production — APEX IPC 2026', 'Product &amp; Brand Marketing Videos', 'HTC U12+ Launch Collateral &amp; Sales Enablement', 'HTC: Regional Keynotes, Commercial Pitches &amp; APAC Localization'],
           '.work-item .story p': [
             'Led booth visual concept and large-scale backdrop print production for DaoAI at APEX IPC 2026 (Anaheim, US); produced demo videos and full trade-show collateral for InnoVEX and Computex.',
